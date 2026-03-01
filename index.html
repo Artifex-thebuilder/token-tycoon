@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Token Tycoon</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Token Tycoon</h1>
+      <p>Optimera output per token. Klicka på Artefakt-fabriken för att producera värde, men håll koll på burn!</p>
+    </header>
+
+    <section class="stats">
+      <div>
+        <span class="label">Tokens Burned</span>
+        <span id="tokens">0</span>
+      </div>
+      <div>
+        <span class="label">Value Generated</span>
+        <span id="value">0</span>
+      </div>
+      <div>
+        <span class="label">Efficiency</span>
+        <span id="eff">0</span>
+      </div>
+      <div>
+        <span class="label">Combo</span>
+        <span id="combo">x1</span>
+      </div>
+    </section>
+
+    <section class="game">
+      <button id="factory" class="factory">Artefakt-fabrik</button>
+      <div class="upgrades">
+        <button id="upgrade" class="upgrade">Investera i automation<br><small>-50 tokens, +2 value/click</small></button>
+        <button id="optimize" class="upgrade">Refaktorera kodbas<br><small>-30 tokens, förbättrar efficiency decay</small></button>
+      </div>
+    </section>
+
+    <section class="highscores">
+      <h2>Highscore-lista</h2>
+      <form id="saveForm">
+        <input type="text" id="playerName" placeholder="Ditt alias" maxlength="12" required />
+        <button type="submit">Spara run</button>
+      </form>
+      <ol id="scoreList"></ol>
+    </section>
+
+    <section class="log">
+      <h2>Logg</h2>
+      <ul id="log"></ul>
+    </section>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

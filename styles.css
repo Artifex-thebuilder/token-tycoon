@@ -1,0 +1,105 @@
+:root {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  color-scheme: dark;
+  --bg: #05060a;
+  --panel: #11131a;
+  --accent: #7ae582;
+  --warn: #ff5e5b;
+  --text: #f5f5f5;
+  --muted: #9ca3af;
+}
+
+body {
+  background: radial-gradient(circle at top, rgba(94,234,212,0.18), transparent 50%), var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem clamp(1rem, 4vw, 4rem);
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+header {
+  text-align: center;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.stats div {
+  background: var(--panel);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.label { color: var(--muted); font-size: 0.85rem; display: block; }
+
+#tokens, #value, #eff, #combo { font-size: 1.6rem; font-weight: 600; }
+
+.game {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.factory {
+  width: min(100%, 420px);
+  padding: 2rem;
+  border-radius: 20px;
+  border: 2px solid var(--accent);
+  background: transparent;
+  color: var(--text);
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.factory:active { transform: scale(0.98); }
+
+.upgrades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.upgrade {
+  width: 200px;
+  padding: 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: var(--panel);
+  color: var(--text);
+}
+
+.highscores, .log {
+  background: var(--panel);
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+#saveForm {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+#playerName { flex: 1; padding: 0.5rem; border-radius: 8px; border: none; }
+
+#scoreList { padding-left: 1rem; }
+
+.log ul, .log li { list-style: none; padding: 0; margin: 0; }
+
+.log li { margin-bottom: 0.3rem; color: var(--muted); font-size: 0.9rem; }
